@@ -1,0 +1,9 @@
+.ProsCons {
+  display: flex;
+  margin: 20px;
+  padding: 20px;
+}
+
+.ProsCons ul {
+  margin: 50px;
+}
