@@ -10,6 +10,7 @@ const products = [
       "Outstanding camera system",
     ],
     cons: ["High price", "Limited customization"],
+    price: 1299,
   },
   {
     id: 2,
@@ -18,6 +19,7 @@ const products = [
       "A high-end Android phone with a dynamic AMOLED display and advanced AI-powered camera processing.",
     pros: ["Vibrant display", "Versatile camera", "Strong multitasking"],
     cons: ["Battery life varies", "Software bloat"],
+    price: 1099,
   },
   {
     id: 3,
@@ -26,6 +28,7 @@ const products = [
       "Next-gen noise-cancelling headphones with improved comfort and studio-grade sound.",
     pros: ["Best-in-class noise cancellation", "Excellent sound quality"],
     cons: ["Premium price"],
+    price: 399,
   },
   {
     id: 4,
@@ -34,6 +37,7 @@ const products = [
       "Lightweight laptop powered by Apple’s M4 chip with exceptional battery efficiency.",
     pros: ["Long battery life", "Silent operation"],
     cons: ["Limited ports"],
+    price: 1499,
   },
   {
     id: 5,
@@ -42,6 +46,7 @@ const products = [
       "A powerful productivity laptop with a stunning OLED display option and strong performance.",
     pros: ["Beautiful design", "Excellent display options"],
     cons: ["Runs warm under heavy load"],
+    price: 1899,
   },
   {
     id: 6,
@@ -50,6 +55,7 @@ const products = [
       "Upgraded hybrid gaming console with improved performance and 4K output when docked.",
     pros: ["Versatile play modes", "Large game library"],
     cons: ["Battery life could be better"],
+    price: 499,
   },
   {
     id: 7,
@@ -58,6 +64,7 @@ const products = [
       "Google’s AI-driven smartphone with the latest Tensor chip and superb computational photography.",
     pros: ["Top-tier camera processing", "Clean Android experience"],
     cons: ["Average battery life"],
+    price: 999,
   },
   {
     id: 8,
@@ -65,7 +72,8 @@ const products = [
     description:
       "A refined fitness and health tracking smartwatch with improved battery life and a slimmer design.",
     pros: ["Accurate health sensors", "Seamless integration with iPhone"],
-    cons: ["Requires iPhone for full functionality"],
+    cons: ["Requires iPhone"],
+    price: 499,
   },
   {
     id: 9,
@@ -74,6 +82,7 @@ const products = [
       "Premium ANC headphones delivering balanced sound and excellent comfort.",
     pros: ["Great comfort", "Strong ANC"],
     cons: ["Less bass than some competitors"],
+    price: 349,
   },
   {
     id: 10,
@@ -82,6 +91,7 @@ const products = [
       "Sony’s next-generation gaming console offering ultra-fast performance and advanced ray tracing.",
     pros: ["Cutting-edge graphics", "Strong exclusive titles"],
     cons: ["Large size", "Limited storage"],
+    price: 699,
   },
   {
     id: 11,
@@ -90,6 +100,7 @@ const products = [
       "Microsoft’s powerful console emphasizing cloud integration and 8K upscaling.",
     pros: ["Great ecosystem", "Fast load times"],
     cons: ["Fewer exclusives"],
+    price: 649,
   },
   {
     id: 12,
@@ -98,6 +109,7 @@ const products = [
       "Professional drone with improved stabilization and a 6K camera.",
     pros: ["Excellent video quality", "Long flight time"],
     cons: ["Expensive", "Not beginner-friendly"],
+    price: 1999,
   },
   {
     id: 13,
@@ -106,6 +118,7 @@ const products = [
       "Action camera with enhanced low-light performance and better stabilization.",
     pros: ["Rugged design", "Versatile mounting options"],
     cons: ["Small battery capacity"],
+    price: 499,
   },
   {
     id: 14,
@@ -114,6 +127,7 @@ const products = [
       "High-resolution e-reader with adjustable warm light and faster page turns.",
     pros: ["Great battery life", "Easy on the eyes"],
     cons: ["Limited functionality"],
+    price: 199,
   },
   {
     id: 15,
@@ -122,14 +136,16 @@ const products = [
       "Ergonomic productivity mouse with customizable buttons and improved sensor accuracy.",
     pros: ["Extremely comfortable", "Highly customizable"],
     cons: ["Pricey for a mouse"],
+    price: 149,
   },
   {
     id: 16,
     name: "Razer Blade 17",
     description:
       "Premium gaming laptop with a high refresh-rate display and upgraded thermal system.",
-    pros: ["Strong gaming performance", "Sleek build"],
+    pros: ["Strong performance", "Sleek build"],
     cons: ["Short battery life", "High cost"],
+    price: 2799,
   },
   {
     id: 17,
@@ -137,7 +153,8 @@ const products = [
     description:
       "High-performance Android tablet with an AMOLED display and S-Pen support.",
     pros: ["Fantastic screen", "Lightweight design"],
-    cons: ["Limited tablet-optimized apps"],
+    cons: ["Limited tablet apps"],
+    price: 899,
   },
   {
     id: 18,
@@ -146,6 +163,7 @@ const products = [
       "Ultra-powerful tablet designed for creative professionals, featuring the M3 chip.",
     pros: ["Blazing performance", "Top-tier display"],
     cons: ["Accessories sold separately", "Expensive"],
+    price: 1199,
   },
   {
     id: 19,
@@ -154,6 +172,7 @@ const products = [
       "Health-focused smartwatch with improved sensors and multi-day battery life.",
     pros: ["Great fitness tracking", "Long battery life"],
     cons: ["Fewer third-party apps"],
+    price: 249,
   },
   {
     id: 20,
@@ -162,6 +181,7 @@ const products = [
       "Smart doorbell with higher resolution video and advanced motion detection.",
     pros: ["Easy installation", "Accurate alerts"],
     cons: ["Subscription required for full features"],
+    price: 299,
   },
 ];
 

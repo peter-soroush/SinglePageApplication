@@ -12,19 +12,20 @@ function Producs() {
     <div>
       <NavBar />
       <h1>Product {usedProduct.name} </h1>
+      <h2>${usedProduct.price}</h2>
       <h4>Description: {usedProduct.description}</h4>
       <div className={style.ProsCons}>
         <h4>Pros</h4>
         <ul>
-          {usedProduct.pros.map((item) => (
-            <li>{item}</li>
+          {usedProduct.pros.map((item, index) => (
+            <li key={`pro-${id}-${index}`}>{item}</li>
           ))}
         </ul>
 
         <h4>Const</h4>
         <ul>
-          {usedProduct.cons.map((item) => (
-            <li>{item}</li>
+          {usedProduct.cons.map((item, index) => (
+            <li key={`pro-${id}-${index}`}>{item}</li>
           ))}
         </ul>
       </div>
